@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0-windows7.0": {
+      "OpenCvSharp4.Windows": {
+        "type": "Direct",
+        "requested": "[4.13.0.20261107, )",
+        "resolved": "4.13.0.20261107",
+        "contentHash": "MuKnXKV70VSS8pSM1DuCE0mI0bydog+pC9FP0kaTxW9ikBAeiQG5x5+uA25V9ABJz57U4Yf7tXYAoXQuCaaWxg==",
+        "dependencies": {
+          "OpenCvSharp4": "4.13.0.20261107",
+          "OpenCvSharp4.WpfExtensions": "4.13.0.20261107",
+          "OpenCvSharp4.runtime.win": "4.13.0.20261107"
+        }
+      },
+      "OpenCvSharp4": {
+        "type": "Transitive",
+        "resolved": "4.13.0.20261107",
+        "contentHash": "QzWQnOQg7pLYEFqiZuzX0K/UwA1K9OhXmY1X9P4pm6iRFp93UJxLHhU87Q60mGHFM+T4QyBfQr177mUlE2XIIQ=="
+      },
+      "OpenCvSharp4.runtime.win": {
+        "type": "Transitive",
+        "resolved": "4.13.0.20261107",
+        "contentHash": "suj3kBH9QX9x/zLvgHgmdudU7/wPbJQInyt2UmnIChgsJQ3x8xyjbFsVKi2hCYyV4J3ENvydgV5jGAcC+oZPVg=="
+      },
+      "OpenCvSharp4.WpfExtensions": {
+        "type": "Transitive",
+        "resolved": "4.13.0.20261107",
+        "contentHash": "Jz7u6i4GHwAVE64+P2xd/g+GPMeZ566YnooE5Z5ARkFRI/uNvJEavoUtj24PdcDlsSbckzlaLmjMHtMVDDhIaw==",
+        "dependencies": {
+          "OpenCvSharp4": "4.13.0.20261107"
+        }
+      }
+    }
+  }
+}
